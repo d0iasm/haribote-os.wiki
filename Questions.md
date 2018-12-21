@@ -51,7 +51,8 @@ SECTIONS
   }
 
   /* The area for program code. */
-  .text : { *(.text) } // 複数のファイルがある場合は？ 複数の .text 領域を全てここに配置する？ 
+  /* 複数のファイルがある場合は？ 複数の .text 領域を全てここに配置する？ */
+  .text : { *(.text) }
 
   /* The area for variables having initial values. */
   .data 0x0400 : AT ( ADDR(.text) + SIZEOF(.text) ) {
