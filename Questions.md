@@ -2,6 +2,8 @@ Questions
 
 - Why does BIOS read IPL to 0x7c00? Does current architecture use this mechanism?
 - What is OS header defined in `os.ls`? What is the role of it?
+
+os.ls
 ```os.ls
 OUTPUT_FORMAT("binary");
 
@@ -30,6 +32,7 @@ SECTIONS {
 }
 ```
 
+api.ls
 ```api.ls
 OUTPUT_FORMAT("binary");
 
@@ -48,7 +51,7 @@ SECTIONS
   }
 
   /* The area for program code. */
-  .text : { *(.text) }
+  .text : { *(.text) } // 複数のファイルがある場合は？ 複数の .text 領域を全てここに配置する？ 
 
   /* The area for variables having initial values. */
   .data 0x0400 : AT ( ADDR(.text) + SIZEOF(.text) ) {
