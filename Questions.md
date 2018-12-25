@@ -69,5 +69,5 @@ SECTIONS
 - What is an app segment by adding 0x60?
 - What is the purpose of a linker script?
 - How does an assembly function return values to a caller written by C?
-- Why does a C compiler execute `__alloca()` when it allocates a variable more than 4k bytes? In the case allocating a variable less than 4k bytes, it is ok just to subtract ESP.
+- Why does a C compiler execute `__alloca()` when it allocates a variable more than 4k bytes? In the case allocating a variable less than 4k bytes, it is ok just to subtract ESP. Probably, the number of 4k bytes is affected by paging system?
 - What the difference between `malloc()` and `alloca()`? In my understanding, malloc allocates memory in heap space, but alloca allocates memory in stack space.
