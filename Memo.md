@@ -1,4 +1,4 @@
-Done in Haribote OS
+## Things done in Haribote OS
 - Bootloader
 - GDT / LDT
 - Interrupt handling
@@ -7,5 +7,5 @@ Done in Haribote OS
 - Console and commands
 - APIs for an application
 
-- NetHack
-https://ja.wikipedia.org/wiki/NetHack
+## TODO: look up more
+- NetHack https://ja.wikipedia.org/wiki/NetHack
